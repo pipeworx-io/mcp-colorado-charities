@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-colorado-charities",
+  "version": "0.1.0",
+  "description": "Colorado charity registrations: whether a charity, paid solicitor or professional fundraising consultant is registered to solicit in Colorado, its status, renewal dates and the financials it filed.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-colorado-charities": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "colorado-charities"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-colorado-charities.git"
+  },
+  "mcpName": "io.github.pipeworx-io/colorado-charities",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "colorado-charities",
+    "gatewaySlug": "colorado-charities",
+    "sourceHash": "v1-9f1eada049664bcc9a44a7b6fcefd935822388a0b5e0d5aa0a70689ba692ac3e",
+    "sourceCommit": "8acd31c641b9e2cfcb87ba8fe597e54082bd89cc"
+  }
+}
